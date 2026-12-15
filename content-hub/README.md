@@ -20,7 +20,7 @@ Set NEXT_PUBLIC_SITE_NAME, NEXT_PUBLIC_SITE_DESCRIPTION, NEXT_PUBLIC_SITE_URL, N
 
 ## Content workflow
 
-Sign in at /admin/login. Create or edit content with title, category, slug, body, sections, publish status, SEO title, meta description, canonical URL, Open Graph image, indexing switch and alt text. Upload one image, PDF or MP4/WebM file up to 50 MB. Use sections JSON as an array of heading/body records; each section renders an H2 and a jump link. Public URLs are /category-slug/page-slug.
+Sign in at /admin/login. Supabase session refresh runs through the Next.js 16 proxy.ts convention. Create or edit content with title, category, slug, body, sections, publish status, SEO title, meta description, canonical URL, Open Graph image, indexing switch and alt text. Upload one image, PDF or MP4/WebM file up to 50 MB. Use sections JSON as an array of heading/body records; each section renders an H2 and a jump link. Public URLs are /category-slug/page-slug.
 
 ## Database model
 
